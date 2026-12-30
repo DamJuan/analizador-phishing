@@ -1,0 +1,15 @@
+De: Marta García <marta.garcia@ejemplo-universidad.es>
+Asunto: Revisión de la práctica de Python - jueves a las 11:00
+
+Hola,
+
+Te escribo para confirmar que nos reuniremos el próximo jueves a las 11:00 en el laboratorio 2 para revisar la práctica del analizador de phishing.
+
+Si quieres repasar la documentación oficial de Python antes de la sesión, la tienes aquí:
+https://docs.python.org/3/
+
+Cualquier duda me dices por aquí.
+
+Un abrazo,
+Marta
+

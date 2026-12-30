@@ -1,0 +1,15 @@
+De: Entregas DHL <notificaciones@dhl-seguimiento-ejemplo.click>
+Asunto: Último aviso: Su paquete no pudo ser entregado
+
+Hola,
+
+Intentamos entregar su envío hoy, pero falta confirmar la dirección de entrega y abonar una pequeña tasa de gestión de 1,99 EUR.
+
+Este es el último aviso antes de devolver el paquete al remitente. Confirme sus datos inmediatamente en el siguiente enlace:
+https://bit.ly/ejemplo-paquete-falso
+
+También puede consultar el estado en:
+http://dhl-reparto-ejemplo.click/estado
+
+Gracias por confiar en nuestro servicio de paquetería.
+

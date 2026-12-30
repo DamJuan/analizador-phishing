@@ -1,0 +1,13 @@
+De: Soporte Cuenta <no-responder@paypa1-ejemplo.top>
+Asunto: Acción requerida: Cuenta bloqueada temporalmente
+
+Estimado usuario,
+
+Hemos limitado temporalmente el acceso a su perfil por un inicio de sesión inusual desde un dispositivo desconocido.
+
+Para evitar que su cuenta sea suspendida definitivamente, entre ahora mismo y actualice su contraseña desde nuestro portal de verificación:
+http://192.0.2.45/paypa1/login
+
+Atentamente,
+Equipo de Atención al Cliente
+

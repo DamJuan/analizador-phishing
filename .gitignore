@@ -1,0 +1,16 @@
+# Caché de Python
+__pycache__/
+*.py[cod]
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Variables de entorno con claves privadas
+.env
+
+# Archivos del sistema y editores
+.DS_Store
+.vs/
+

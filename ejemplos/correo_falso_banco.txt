@@ -1,0 +1,15 @@
+De: Seguridad BBVA <alertas@ejemplo-bbva-seguridad.xyz>
+Asunto: URGENTE: Acceso no autorizado detectado en su cuenta
+
+Estimado cliente,
+
+Hemos detectado actividad sospechosa en su banca online. Por motivos de seguridad, su cuenta será suspendida en las próximas 24 horas si no confirma su identidad.
+
+Por favor, verifique su cuenta ahora mismo accediendo al siguiente enlace seguro:
+http://ejemplo-bbva-seguridad.xyz/verificar-acceso
+
+Si no realiza esta acción requerida de forma inmediata, bloquearemos sus tarjetas de manera preventiva.
+
+Atentamente,
+Departamento de Seguridad
+
